@@ -7,7 +7,7 @@ EXPOSE 80
 RUN apt-get update && apt-get install -y --no-install-recommends supervisor && rm -rf /var/lib/apt/lists/*
 
 # UUID خودتان را اینجا بگذارید یا در Doprax به‌صورت متغیر محیطی تنظیم کنید
-ENV UUID=""
+
 ENV VMESS_WSPATH=/vmess
 ENV VLESS_WSPATH=/vless
 ENV XHTTP_PATH=/xhttp
